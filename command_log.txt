@@ -1,0 +1,76 @@
+> ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::293d:b361:fbcb:e877%20
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+
+Ethernet adapter Ethernet 4:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::ffb1:7fa0:dc8c:eb4a%10
+   IPv4 Address. . . . . . . . . . . : 192.168.59.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : www.tendawifi.com
+   Link-local IPv6 Address . . . . . : fe80::9b10:60d2:196c:3a16%16
+   IPv4 Address. . . . . . . . . . . : 192.168.1.193
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.1.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+----------------------------------------
+2025-07-16 23:47:00.413481: Uploaded dataset: rootkey.csv with shape (1, 2)
+2025-08-09 18:15:32.278279: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:16:01.065107: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:16:07.187853: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:16:16.552193: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:18:47.356206: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:18:55.232390: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:18:55.684831: Machine Learning: Used Quick Titanic Survival Prediction
+2025-08-09 18:19:00.754932: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:19:01.281023: Machine Learning: Used Quick Titanic Survival Prediction
+2025-08-09 18:19:09.173706: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:19:11.853071: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:19:12.300302: Machine Learning: Used Quick Titanic Survival Prediction
+2025-08-09 18:19:19.668360: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:19:22.150565: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:19:22.607591: Machine Learning: Used Quick Titanic Survival Prediction
+2025-08-09 18:19:25.204881: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:19:25.692708: Machine Learning: Used Quick Titanic Survival Prediction
+2025-08-09 18:43:39.669854: Machine Learning: Used Titanic Survival Prediction
+2025-08-09 18:43:39.775209: Machine Learning: Used Quick Titanic Survival Prediction
+2025-08-09 18:56:33.190778: Machine Learning: Used Titanic Survival Prediction
+2025-08-10 19:09:49.351151: Machine Learning: Used Titanic Survival Prediction
+2025-08-10 19:17:13.815417: Machine Learning: Used Titanic Survival Prediction
+2025-08-10 19:17:20.121053: Machine Learning: Used Titanic Survival Prediction
+2025-08-10 19:17:20.286575: Machine Learning: Used Quick Titanic Survival Prediction
+2025-08-10 19:23:10.631378: Machine Learning: Used Titanic Survival Prediction
+2025-08-10 20:43:13.182878: Machine Learning: Used Titanic Survival Prediction
